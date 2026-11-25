@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Online Recruitment Form</title>
+    <title>Online Reservation Form</title>
 </head>
 <body>
-    <h2>Apply for a Job</h2>
+    <h2>Book a Ticket</h2>
     
     <form action="apply.jsp" method="post">
         
