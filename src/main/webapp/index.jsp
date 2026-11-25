@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Online Recruitment System</title>
+    <title>Online Reservation System</title>
 </head>
 <body>
-    <h1>Welcome to the Online Recruitment System</h1>
+    <h1>Welcome to the Online Reservation System</h1>
     <p>This is a simple web application built using JSP and Maven.</p>
 
     <h3>What would you like to do?</h3>
